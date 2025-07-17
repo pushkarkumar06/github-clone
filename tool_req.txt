@@ -1,0 +1,20 @@
+BACKEND TECHNOLOGIES <-:->
+
+1 -> VS CODE
+2 -> Browser Need to check the output (Chrome)
+3 -> Node js (Bcz outside the browser if we want to run java script code , so we need node js) :)
+4 -> git and Git-Hub ..
+5 -> Frameworks (Node.js , Express.js) ...
+6 -> Package -> Yargs (provided by Node package Manager)...
+7 -> DataBase -> MongoDB....
+8 -> Testing Framework -> Jest      (provided by React)..
+9 -> Deployement Platform -> AWS (Amazon Web Services)...
+
+
+FRONTEND TECHNOLOGIES <-:->
+
+1 -> HTML , CSS , JAVA SCRIPT , REACT.JS
+2 -> Bootstrap
+3 -> 
+
+
