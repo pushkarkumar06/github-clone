@@ -18,7 +18,9 @@ yargs(hideBin(process.argv))
                 type: "string",
             });
         },
-        addRepo
+        (argv) => {
+            addRepo(argv.file);
+        }
     )  
     .command(
         "commit <message>",
@@ -29,7 +31,9 @@ yargs(hideBin(process.argv))
                 type: "string",
             });
         },
-        commitRepo
+        (argv) => {
+            commitRepo(argv.message);
+        }
     )
     .command("push", "Push the committed files to the remote repository", {}, pushRepo)
     .command("pull", "Pull the latest changes from the remote repository", {}, pullRepo)
